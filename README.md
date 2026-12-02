@@ -34,22 +34,22 @@ Total: **6,750** lines of code across **34** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,236 · **Forks**: 45 · **Open issues**: 86 · **Contributors**: 21
+- **Stars**: 1,237 · **Forks**: 46 · **Open issues**: 86 · **Contributors**: 21
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 100 · **Open PRs**: 6 · **Closed issues**: 47 · **Open issues**: 39 · **Commits**: 129
+- **Releases**: 13 · **Merged PRs**: 100 · **Open PRs**: 7 · **Closed issues**: 47 · **Open issues**: 39 · **Commits**: 129
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-02 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last180d | 2026-06-04 | 0 | 1 | 0 | 0 | 0 | 1 |
-| 360d | 2025-12-06 | 0 | 3 | 2 | 0 | 8 | 6 |
-| last720d | 2024-12-11 | 3 | 63 | 6 | 21 | 25 | 73 |
+| 30d | 2026-11-02 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-03 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-03 | 0 | 1 | 1 | 0 | 0 | 1 |
+| last180d | 2026-06-05 | 0 | 1 | 1 | 0 | 0 | 1 |
+| 360d | 2025-12-07 | 0 | 3 | 3 | 0 | 8 | 6 |
+| last720d | 2024-12-12 | 3 | 63 | 7 | 21 | 25 | 73 |
 
 ## Improve this data
 
@@ -60,4 +60,4 @@ Install metadata for lazyjj lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:34:11Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:46:02Z._
