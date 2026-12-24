@@ -34,7 +34,7 @@ Total: **6,750** lines of code across **34** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,237 · **Forks**: 47 · **Open issues**: 86 · **Contributors**: 21
+- **Stars**: 1,238 · **Forks**: 47 · **Open issues**: 86 · **Contributors**: 21
 
 ## Totals (cumulative)
 
@@ -44,22 +44,12 @@ Total: **6,750** lines of code across **34** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-26 | 0 | 1 | 0 | 0 | 0 | 1 |
-| 360d | 2025-12-28 | 0 | 3 | 2 | 0 | 7 | 4 |
-| last720d | 2025-01-02 | 3 | 62 | 6 | 21 | 25 | 73 |
-
-## Distribution status
-
-Reported by **15** distros on [repology.org](https://repology.org/project/lazyjj). **11** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.6.1` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Nix unstable | `0.6.1` | ✅ latest |
+| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-27 | 0 | 1 | 0 | 0 | 0 | 1 |
+| 360d | 2025-12-29 | 0 | 3 | 2 | 0 | 7 | 4 |
+| last720d | 2025-01-03 | 3 | 62 | 6 | 21 | 25 | 73 |
 
 ## Improve this data
 
@@ -70,4 +60,4 @@ Install metadata for lazyjj lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:16:06Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:37:14Z._
