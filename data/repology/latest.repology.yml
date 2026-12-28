@@ -1,29 +1,10 @@
-- repo: homebrew
-  srcname: lazyjj
-  visiblename: lazyjj
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: TUI for Jujutsu/jj
-- repo: nix_stable_26_11
-  srcname: lazyjj
-  visiblename: lazyjj
-  version: 0.6.1
-  origversion: null
-  status: newest
-  summary: TUI for Jujutsu/jj
-  maintainers:
-    - cole.mickens@gmail.com
-    - gaetan@glepage.com
-  licenses:
-    - Apache-2.0
 - repo: arch
   subrepo: extra
   srcname: lazyjj
   binname: lazyjj
   visiblename: lazyjj
   version: 0.6.1
-  origversion: 0.6.1-1
+  origversion: 0.6.1-2
   status: newest
   summary: TUI for Jujutsu/jj
   licenses:
@@ -34,6 +15,13 @@
   version: 0.6.1
   origversion: null
   status: newest
+  summary: TUI for Jujutsu/jj
+- repo: homebrew
+  srcname: lazyjj
+  visiblename: lazyjj
+  version: HEAD
+  origversion: null
+  status: rolling
   summary: TUI for Jujutsu/jj
 - repo: liguros_stable
   srcname: dev-vcs/lazyjj
@@ -94,7 +82,7 @@
   binname: lazyjj
   visiblename: lazyjj
   version: 0.6.1
-  origversion: 0.6.1-1
+  origversion: 0.6.1-2
   status: newest
   summary: TUI for Jujutsu/jj
   licenses:
@@ -134,6 +122,18 @@
   licenses:
     - Apache-2.0
 - repo: nix_stable_26_05
+  srcname: lazyjj
+  visiblename: lazyjj
+  version: 0.6.1
+  origversion: null
+  status: newest
+  summary: TUI for Jujutsu/jj
+  maintainers:
+    - cole.mickens@gmail.com
+    - gaetan@glepage.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
   srcname: lazyjj
   visiblename: lazyjj
   version: 0.6.1
