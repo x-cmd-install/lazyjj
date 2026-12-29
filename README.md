@@ -34,7 +34,7 @@ Total: **6,750** lines of code across **34** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,238 · **Forks**: 48 · **Open issues**: 86 · **Contributors**: 21
+- **Stars**: 1,239 · **Forks**: 48 · **Open issues**: 86 · **Contributors**: 21
 
 ## Totals (cumulative)
 
@@ -44,12 +44,12 @@ Total: **6,750** lines of code across **34** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-01 | 0 | 1 | 0 | 0 | 0 | 1 |
-| 360d | 2026-01-02 | 0 | 3 | 2 | 0 | 6 | 4 |
-| last720d | 2025-01-07 | 3 | 62 | 6 | 20 | 25 | 73 |
+| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-02 | 0 | 1 | 0 | 0 | 0 | 1 |
+| 360d | 2026-01-03 | 0 | 3 | 2 | 0 | 6 | 4 |
+| last720d | 2025-01-08 | 3 | 62 | 6 | 20 | 25 | 73 |
 
 ## Distribution status
 
@@ -70,4 +70,4 @@ Install metadata for lazyjj lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:16:45Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:35:28Z._
