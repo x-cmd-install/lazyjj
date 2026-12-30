@@ -44,22 +44,12 @@ Total: **6,750** lines of code across **34** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 0 | 1 | 0 | 0 | 0 | 1 |
-| 360d | 2026-01-03 | 0 | 3 | 2 | 0 | 6 | 4 |
-| last720d | 2025-01-08 | 3 | 62 | 6 | 20 | 25 | 73 |
-
-## Distribution status
-
-Reported by **15** distros on [repology.org](https://repology.org/project/lazyjj). **11** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.6.1` | ✅ latest |
-| Homebrew | `0.6.1` | ✅ latest |
-| Nix unstable | `0.6.1` | ✅ latest |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 0 | 1 | 0 | 0 | 0 | 1 |
+| 360d | 2026-01-04 | 0 | 3 | 2 | 0 | 6 | 4 |
+| last720d | 2025-01-09 | 3 | 62 | 6 | 20 | 25 | 73 |
 
 ## Improve this data
 
@@ -70,4 +60,4 @@ Install metadata for lazyjj lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:35:28Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:10:56Z._
